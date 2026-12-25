@@ -1,0 +1,38 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 10
+enableXsrfProtection = true
+enableCORS = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+headingFont = "Manrope"
+font = "Manrope, sans-serif"
+base = "light"
+primaryColor = "#205C48"
+backgroundColor = "#F6F6F0"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17201B"
+borderColor = "#DDE2D9"
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#163E33"
+secondaryBackgroundColor = "#235343"
+textColor = "#F6F6F0"
+primaryColor = "#D7F36B"
+borderColor = "#446759"
+
+[[theme.fontFaces]]
+family = "Manrope"
+url = "app/static/Manrope.ttf"
+weight = "200 800"
+style = "normal"
